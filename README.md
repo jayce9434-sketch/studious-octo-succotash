@@ -1,0 +1,61 @@
+# GORA Playground (VR only)
+
+## Put it online (GitHub Pages)
+1. Upload everything in this folder (index.html, game.js, assets/) to a GitHub repo.
+2. Settings > Pages > Deploy from branch > main / root.
+3. Open the https://<you>.github.io/<repo>/ link in your Quest browser and press ENTER VR.
+   (Browsers need one tap to start VR; after that it's loading screen -> game.)
+
+## Movement (like Gorilla Tag)
+You have no feet. Your hands hold you up: stand normally with your arms down and your hands are on the floor.
+Push off the ground or walls to run, climb and jump. Lift both hands and you sink to the ground.
+Height in settings makes you bigger or smaller (and your reach with it).
+
+## Controls
+Trigger = index finger · Grip = middle fingers · A/X/B/Y or thumb on stick = thumb
+Grip near a bot, corpse, loose body part or your flask = grab it. Let go while swinging = throw.
+Swing a hand fast into a bot or player = punch.
+Click LEFT STICK = settings (point with right hand, pull trigger)
+Y = mic on/off · Right stick = turn (snap / smooth / off in settings)
+
+## Settings (saved on the headset)
+Tabs: General (height, arm length, volumes, mic, mouth sensitivity, turning, fur colour, name, respawn),
+Expressions, Shop.
+
+## Rooms
+Everyone joins PUBLIC. For a private room add #code to the link, e.g. .../#myfriends
+
+## Face expressions
+Settings > Expressions: Neutral, Happy, Angry, Sad, Shocked, Scared, Crying.
+Pick one: 1 second later your face does it for a random 8-20 seconds (tap again to stop).
+Expressions are visual only (no sounds). Quest Pro also uses the headset's face sensors when allowed.
+
+## Drop tower
+Touch a pad at its base with your hand to go to the 30 / 50 / 80 / 130 / 200 m levels.
+
+## Health, falls and gore
+Health is 100 (left wrist). It slowly heals after 15 s without damage.
+- 20 m+: 30 damage and a bouncy ragdoll
+- 30 m+: 10% chance a hand comes off
+- 50 m+: 70 damage, 20% chance a hand comes off
+- 80 m+: death, 40% chance a hand comes off
+Corpses are ragdolls you can grab and throw; they stay 4 minutes.
+
+## Bots
+10 bots roam the ground and 3 stand on every tower level; each has a name. Dead bots respawn.
+Punch or grab one and it gets angry (angry face, red name), chases you and fights back for 3 minutes.
+Bots are local to each player (not shared between players).
+
+## Ambers, Tokens and the shop
+- 10 free Ambers every day. Kill a bot = 1 Token, kill a real player = 2 Tokens.
+- 20 Tokens = 1 Amber (Shop tab). Caps: 1,500 Ambers, 5,000 Tokens.
+- Strength Flask: 20 Ambers for one use, or 100 Ambers to own it forever (refills).
+
+## Strength Flask
+It sits on your chest. Grab it, pull the cork with your other hand, tip it into your mouth and drink it all.
+Strength lasts 5 minutes (lost if you die) and only matters while grabbing:
+- one hand on a finger, hand, forearm or upper arm and yank = rip it off
+- one hand on the head, the other on the chest, pull apart = head (and spine) comes off
+- both hands on the head, pull apart = head splits in half
+- one hand on the chest, the other on the belly, pull apart = torso tears in half
+Real players can be punched but not ripped apart.
