@@ -46,8 +46,15 @@ Corpses are ragdolls you can grab and throw; they stay 4 minutes.
 Punch or grab one and it gets angry (angry face, red name), chases you and fights back for 3 minutes.
 Bots are local to each player (not shared between players).
 
+## Boss: BRUTUS
+A giant monkey with glowing red eyes guards the stone arena (pillars with torches, sign at the gate).
+Step inside and he hunts you: heavy punches (18-26 damage, big knockback) and a two-fist ground slam
+that sends a shockwave out ~4.5 m (jump or stay back). Below 40% health he ENRAGES: faster, slams more often.
+He has 450 health, can't be knocked over or grabbed while alive, and won't chase you far outside the arena.
+Kill him for +10 Ambers. His giant corpse can be grabbed and ripped apart like any other. He returns after 5 minutes.
+
 ## Ambers, Tokens and the shop
-- 10 free Ambers every day. Kill a bot = 1 Token, kill a real player = 2 Tokens.
+- 10 free Ambers every day. Kill a bot = 3 Tokens, kill a real player = 2 Tokens, kill the boss = 10 Ambers.
 - 20 Tokens = 1 Amber (Shop tab). Caps: 1,500 Ambers, 5,000 Tokens.
 - Strength Flask: 20 Ambers for one use, or 100 Ambers to own it forever (refills).
 
